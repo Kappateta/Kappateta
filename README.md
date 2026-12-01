@@ -32,6 +32,7 @@
 ### Projetos em destaque
 | Projeto | Descrição | Stack |
 |---|---|---|
+| Casa de Carnes JP 🔒 | Sistema web para açougue, com banco de dados e geração de PDFs *(projeto para cliente, código privado)* | React · TypeScript · Supabase · Tailwind |
 | [pi-medicare-backend-4a](https://github.com/Kappateta/pi-medicare-backend-4a) | Backend REST do Projeto Integrador Medicare, com autenticação | Spring Boot · JPA · MySQL · Spring Security |
 | [previsor-brasileirao](https://github.com/Kappateta/previsor-brasileirao) + [backend](https://github.com/Kappateta/previsor-backend) | Previsão de resultados do Brasileirão com modelo de ML | Python · ML · Web |
 | [terra-aurei-imoveis](https://github.com/Kappateta/terra-aurei-imoveis) | Site para imobiliária | TypeScript |
